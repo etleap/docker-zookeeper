@@ -3,7 +3,7 @@
 
 FROM debian:13.6-slim
 
-RUN apt-get update && apt-get install -y wget gnupg
+RUN apt-get update && apt-get upgrade -y && apt-get install -y wget gnupg
 
 RUN mkdir -p /etc/apt/keyrings && \
     wget -O - https://packages.adoptium.net/artifactory/api/gpg/key/public | tee /etc/apt/keyrings/adoptium.asc && \
